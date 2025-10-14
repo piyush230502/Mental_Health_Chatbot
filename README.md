@@ -7,7 +7,7 @@ A compassionate AI-powered mental health support chatbot built with Streamlit an
 ## 🚀 Live Demo
 
 **Try the app right now:**  
-👉 [Live Application]((https://www.perplexity.ai/apps/bf305c5e-71ce-46db-9550-044fbad03925))
+👉 [Live Application](https://www.perplexity.ai/apps/bf305c5e-71ce-46db-9550-044fbad03925)
 
 ---
 
